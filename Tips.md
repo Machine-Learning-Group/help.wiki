@@ -1,5 +1,5 @@
 ## New to ML and are from a programing background?
-[@dashster18](https://github.com/dashster18) left a great comment on the [gitter](https://gitter.im/Machine-Learning-Group/chat) channel:
+[@dashster18](https://github.com/dashster18) left a great comment on the [gitter](https://gitter.im/Machine-Learning-Group/chat) channel on 28th March 2016:
 
 _Personally, 2.5 years ago I started dabbling with ML by self-learning it by the Andrew Ng Coursera course which was awesome, but I only really learned the concepts at a cursory level. About 1.5 years ago, I doubled down on ML and started quite seriously learning it, getting to a point where I could apply it to business problems at work. Here are of the things I found that were quite helpful with learning ML by yourself:_
 
